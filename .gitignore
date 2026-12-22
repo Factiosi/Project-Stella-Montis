@@ -17,6 +17,12 @@ installer/output/
 *.dist/
 *.onefile-build/
 
+# Local only
+.cursor/
+.claude/
+/AGENTS.md
+/CLAUDE.md
+
 # OS / editor
 .DS_Store
 Thumbs.db
